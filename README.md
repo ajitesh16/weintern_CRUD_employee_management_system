@@ -56,7 +56,7 @@ Base path: `/api/employees`
 
 Example JSON body:
 ```json
-{"name":"Ananya Shah","department":"Design","role":"Product Designer","salary":62000,"join_date":"2024-06-10"}
+{"name":"Raj Sharma","department":"Design","role":"Product Designer","salary":72000,"join_date":"2026-09-01"}
 ```
 List query parameters: `search`, `department`, `sortBy`, `order`.
 
