@@ -1,6 +1,6 @@
-# PeopleDesk — CRUD Employee Management System
+# PeopleDesk - CRUD Employee Management System
 
-A full-stack HR employee directory created for **WeIntern Full Stack Development — Week 2, Task 2**.
+A full-stack HR employee directory created for **WeIntern Full Stack Development - Week 2, Task 2**.
 
 ## Features
 - Create, view, edit and delete employee records.
