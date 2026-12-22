@@ -74,4 +74,4 @@ Import `postman/Employee-Management.postman_collection.json`. Run the health che
 A deep teal sidebar and restrained teal actions establish a professional HR identity. Neutral backgrounds keep the employee table readable. CSS Grid and responsive breakpoints adapt the dashboard to smaller screens. The frontend is served by Express from the same origin as the REST API, avoiding separate frontend server configuration.
 
 ## Scope
-This is an internship demonstration. It does not implement login/roles, production security hardening or real payroll processing. Sample employee records are fictional.
+*This is an internship demonstration. It does not implement login/roles, production security hardening or real payroll processing. Sample employee records are fictional.*
